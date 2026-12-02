@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/04DepositRates` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppDepositRates`](https://github.com/YuZhangWang/CppDepositRates) |
-| 配套博客 | [Deposit Rates](https://yuzhang.wang/project-cpp-deposit-rates/) |
+| 配套博客 | [Deposit Rates](https://yuzhang.wang/191-cpp-deposit-rates/) |
 
 ## 目录结构
 
@@ -134,7 +134,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[Deposit Rates](https://yuzhang.wang/project-cpp-deposit-rates/)
+- 博客文章：[Deposit Rates](https://yuzhang.wang/191-cpp-deposit-rates/)
 - GitHub 仓库：[CppDepositRates](https://github.com/YuZhangWang/CppDepositRates)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
